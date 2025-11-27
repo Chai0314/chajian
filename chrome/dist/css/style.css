@@ -1,0 +1,29 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  padding: 20px;
+}
+.main{
+  width: 64px;
+}
+.main .btn{
+  width: 64px;
+  height: 64px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  background: #2f89de;
+  color: #ffffff;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+.main .btn:hover{
+  background: #1070BC;
+}
+.main .btn .icon{
+  margin-bottom: 3px;
+}

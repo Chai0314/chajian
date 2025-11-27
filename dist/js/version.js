@@ -1,0 +1,1 @@
+;!function(){window['dxm-crx']={version:"0.3.7"};}();

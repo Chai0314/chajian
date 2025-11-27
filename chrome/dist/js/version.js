@@ -1,0 +1,1 @@
+;!function(){window.has_mtw_plugin={version:"1.19.2"};}();
